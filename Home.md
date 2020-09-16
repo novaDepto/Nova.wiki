@@ -35,3 +35,5 @@ Reconocemos nuestras cualidades, capacidades y áreas de oportunidad. Las aprove
 
 **Perseverancia**  
 Una vez tomada una decisión, llevamos a cabo las actividades necesarias para alcanzar lo decidido, aunque surjan dificultades internas o externas.
+
+**Bailar Cumbia**
